@@ -116,6 +116,14 @@
       "marime": 91001813,
       "noutati": "Rapoarte de erori anonime, cu acordul tău (le poți opri din Setări). Reparații mici.",
       "platforma": "windows"
+    },
+    "easy-books-windows": {
+      "versiune": "0.1.2",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.2/Instaleaza-Easy-Books-0.1.2.exe",
+      "sha256": "eb16173f42e43acaeab1609a098142602af22f182f08db07031ce67775757e29",
+      "marime": 65932987,
+      "noutati": "Raportează o problemă (Ajutor, Control Shift R). Vocile Supertonic verifică singure placa video și trec pe procesor dacă sunetul iese cu fâșâit. Căutare în bibliotecă (Control F).",
+      "platforma": "windows"
     }
   }
 }
