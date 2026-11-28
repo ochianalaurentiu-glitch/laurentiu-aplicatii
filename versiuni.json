@@ -26,11 +26,11 @@
       ]
     },
     "easy-books": {
-      "versiune": "0.4.1",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.1/Easy-Books-0.4.1-Universal.pkg",
-      "sha256": "9e203a30bfcf48db06d709bfd5db6d70fafa14dfcc3b8141f5962edf4883da8c",
-      "marime": 390286823,
-      "noutati": "Rapoarte de erori anonime, cu acordul tău (le poți opri din Setări). Reparații mici.",
+      "versiune": "0.4.2",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.2/Easy-Books-0.4.2-Universal.pkg",
+      "sha256": "9738b73a3c4e2026692edf4eb2ad8d01eda5d3aba7788948d8faa31def7cf7f1",
+      "marime": 390692634,
+      "noutati": "Raportează o problemă (meniul Ajutor): scrii ce nu merge și ajunge direct la noi. Importul multor cărți deodată nu se mai oprește la câteva sute de cărți.",
       "macosMinim": "13.0",
       "procesoare": [
         "arm64",
