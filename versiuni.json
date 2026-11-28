@@ -37,6 +37,14 @@
         "x86_64"
       ]
     },
+    "easy-books-windows": {
+      "versiune": "0.1.2",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.2/Instaleaza-Easy-Books-0.1.2.exe",
+      "sha256": "eb16173f42e43acaeab1609a098142602af22f182f08db07031ce67775757e29",
+      "marime": 65932987,
+      "noutati": "Raportează o problemă (Ajutor, Control Shift R). Vocile Supertonic verifică singure placa video și trec pe procesor dacă sunetul iese cu fâșâit. Căutare în bibliotecă (Control F).",
+      "platforma": "windows"
+    },
     "la-un-pahar": {
       "versiune": "1.0.12",
       "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/la-un-pahar-1.0.12/La-un-pahar-de-vorba-1.0.12-Universal.pkg",
@@ -85,6 +93,18 @@
         "arm64"
       ]
     },
+    "ro-tts": {
+      "versiune": "0.2.6",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.2.6/Instaleaza-RO-TTS-0.2.6.zip",
+      "sha256": "ac456c19b0b38a9a3c0dcc2aba63cea6b86b95d851181a236c092534c46a1e42",
+      "marime": 121873,
+      "noutati": "Numele nou: RO TTS (fostul Voce RO). Actualizare automată. În instalator alegi pentru fiecare voce mărimea, cu mostră de ascultat; se descarcă doar ce s-a schimbat. Mai puține pocnete la navigarea rapidă. Citiri noi: cap., cpt., numele aplicațiilor. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
+      "macosMinim": "14.0",
+      "procesoare": [
+        "arm64"
+      ],
+      "instalator": "zip"
+    },
     "tv-accesibil": {
       "versiune": "2.3.2",
       "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/tv-accesibil-2.3.2/Easy-TV-2.3.2-Universal.pkg",
@@ -115,14 +135,6 @@
       "sha256": "568223fdaa78ec890d25750a03673fd798e69ce7aaecc380fe40fa875a0e6e21",
       "marime": 91001813,
       "noutati": "Rapoarte de erori anonime, cu acordul tău (le poți opri din Setări). Reparații mici.",
-      "platforma": "windows"
-    },
-    "easy-books-windows": {
-      "versiune": "0.1.2",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.2/Instaleaza-Easy-Books-0.1.2.exe",
-      "sha256": "eb16173f42e43acaeab1609a098142602af22f182f08db07031ce67775757e29",
-      "marime": 65932987,
-      "noutati": "Raportează o problemă (Ajutor, Control Shift R). Vocile Supertonic verifică singure placa video și trec pe procesor dacă sunetul iese cu fâșâit. Căutare în bibliotecă (Control F).",
       "platforma": "windows"
     }
   }
