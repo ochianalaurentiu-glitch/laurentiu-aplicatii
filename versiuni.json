@@ -58,11 +58,11 @@
       ]
     },
     "mixer": {
-      "versiune": "6.1.9",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/mixer-6.1.9/Mixer-6.1.9-Universal.pkg",
-      "sha256": "e01519e149c280fea8e9521c4c3e0dd3d863bb84ec2ec6321b2f6411ceaacb9a",
-      "marime": 4614622,
-      "noutati": "Rapoarte de erori anonime, cu acordul tău (le poți opri din Setări). Reparații mici.",
+      "versiune": "6.2.0",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/mixer-6.2.0/Mixer-6.2.0-Universal.pkg",
+      "sha256": "54e256363b5b69ee205069c8f6b5c9e2210e4d6155378b303498dc3d0c25e568",
+      "marime": 4704889,
+      "noutati": "Corecție pentru căștile Beyerdynamic DT 770 Pro (250 Ω), în Setări: înaltele ascuțite mai blânde, doar în căști (ce se transmite în aplicații rămâne neschimbat). Avertisment pentru câștigul prea mare al plăcii.",
       "macosMinim": "14.2",
       "procesoare": [
         "arm64",
