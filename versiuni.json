@@ -106,11 +106,11 @@
       "instalator": "zip"
     },
     "tv-accesibil": {
-      "versiune": "2.3.2",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/tv-accesibil-2.3.2/Easy-TV-2.3.2-Universal.pkg",
-      "sha256": "74995a4a5b546bfc2135fadf0d58b3aab0ea4b58a234f80e148666ce3b12b7a4",
-      "marime": 1854766,
-      "noutati": "Rapoarte de erori anonime, cu acordul tău (le poți opri din Setări). Reparații mici.",
+      "versiune": "2.3.3",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/tv-accesibil-2.3.3/Easy-TV-2.3.3-Universal.pkg",
+      "sha256": "3151bb5451508e9c7c9ce460563b05d843d563e6d8c3c90edbfff20bd5643a6c",
+      "marime": 1855122,
+      "noutati": "Când imaginea e pe tot ecranul (tasta F), ecranul nu se mai stinge și Mac-ul nu se mai blochează; la ieșire sau oprire se poartă iar normal.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
