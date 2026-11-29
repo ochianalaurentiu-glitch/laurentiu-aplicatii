@@ -94,11 +94,11 @@
       ]
     },
     "ro-tts": {
-      "versiune": "0.2.6",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.2.6/Instaleaza-RO-TTS-0.2.6.zip",
-      "sha256": "ac456c19b0b38a9a3c0dcc2aba63cea6b86b95d851181a236c092534c46a1e42",
+      "versiune": "0.2.7",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.2.7/Instaleaza-RO-TTS-0.2.7.zip",
+      "sha256": "80aac1c8d1a6b5d79c33d3f001a0c7f5a5caff64c4846c511336eb9e25d487d8",
       "marime": 121873,
-      "noutati": "Numele nou: RO TTS (fostul Voce RO). Actualizare automată. În instalator alegi pentru fiecare voce mărimea, cu mostră de ascultat; se descarcă doar ce s-a schimbat. Mai puține pocnete la navigarea rapidă. Citiri noi: cap., cpt., numele aplicațiilor. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
+      "noutati": "La tastare, literele mari se anunță „majusculă”; „ă” singur se citește „ă din a”; Ș și Ț se citesc corect (nu cu numele englezesc); TB/GB/MB/KB se citesc terabaiți/gigabaiți/megabaiți/kilobaiți. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
       "macosMinim": "14.0",
       "procesoare": [
         "arm64"
