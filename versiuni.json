@@ -94,11 +94,11 @@
       ]
     },
     "ro-tts": {
-      "versiune": "0.2.8",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.2.8/Instaleaza-RO-TTS-0.2.8.zip",
-      "sha256": "6c4fd71617ef9b79351f0ac7adf80058a356af3e37067a885c36fef1d593496a",
-      "marime": 121873,
-      "noutati": "Ș și Ț se citesc acum corect și la tastare („șe”, „țe”, „majusculă țe”), nu cu numele englezesc. Plus, de la 0.2.7: „majusculă” la literele mari, „ă din a”, baiți. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
+      "versiune": "0.2.9",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.2.9/Instaleaza-RO-TTS-0.2.9.zip",
+      "sha256": "6f289be3259984f1108963fd76f489dabf467200a5ef75681541cde7e8aaef37",
+      "marime": 121875,
+      "noutati": "Ș și Ț se citesc corect și la tastare, inclusiv după alte anunțuri ale VoiceOver („majusculă țe”). Reparată și o problemă a versiunii 0.2.8, la care vocile puteau să nu pornească. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
       "macosMinim": "14.0",
       "procesoare": [
         "arm64"
