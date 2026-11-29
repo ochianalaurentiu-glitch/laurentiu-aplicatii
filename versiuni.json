@@ -94,11 +94,11 @@
       ]
     },
     "ro-tts": {
-      "versiune": "0.2.9",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.2.9/Instaleaza-RO-TTS-0.2.9.zip",
-      "sha256": "6f289be3259984f1108963fd76f489dabf467200a5ef75681541cde7e8aaef37",
-      "marime": 121875,
-      "noutati": "Ș și Ț se citesc corect și la tastare, inclusiv după alte anunțuri ale VoiceOver („majusculă țe”). Reparată și o problemă a versiunii 0.2.8, la care vocile puteau să nu pornească. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
+      "versiune": "0.3.0",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.3.0/Instaleaza-RO-TTS-0.3.0.zip",
+      "sha256": "9e01c644fd73600811687dfb87c5f35d6685537b1e8ab4661664d4c986017743",
+      "marime": 121872,
+      "noutati": "Textele scrise numai cu majuscule, de exemplu subtitrările, se citesc normal, nu pe litere. „Geiger” se citește corect. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
       "macosMinim": "14.0",
       "procesoare": [
         "arm64"
