@@ -26,11 +26,11 @@
       ]
     },
     "easy-books": {
-      "versiune": "0.4.2",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.2/Easy-Books-0.4.2-Universal.pkg",
-      "sha256": "9738b73a3c4e2026692edf4eb2ad8d01eda5d3aba7788948d8faa31def7cf7f1",
-      "marime": 390692634,
-      "noutati": "Raportează o problemă (meniul Ajutor): scrii ce nu merge și ajunge direct la noi. Importul multor cărți deodată nu se mai oprește la câteva sute de cărți.",
+      "versiune": "0.4.4",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.4/Easy-Books-0.4.4-Universal.pkg",
+      "sha256": "e2ad67b8225f9b5d3118a3de37355a01eff4837713f625d4e3c7d8a1bc33e927",
+      "marime": 390885744,
+      "noutati": "Biblioteca pe rafturi: cărțile stau pe rafturi, cu cotorul colorat și titlul scris vertical (în modul grilă). Textul cărții pe o foaie crem, ca tipărit, și temă neagră ca aspect de bază. Coperta se deschide când deschizi o carte. Pauze puțin mai lungi după punctuație. Autori și Colecții în bibliotecă. Regulile de citire la zi.",
       "macosMinim": "13.0",
       "procesoare": [
         "arm64",
