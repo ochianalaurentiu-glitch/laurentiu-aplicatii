@@ -38,11 +38,11 @@
       ]
     },
     "easy-books-windows": {
-      "versiune": "0.1.3",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.3/Instaleaza-Easy-Books-0.1.3.exe",
-      "sha256": "848cf8f06362c34f4f7fc2c01cd64ed1aabbd0ab4c157f695105e7232dae6969",
-      "marime": 65927303,
-      "noutati": "Actualizarea din aplicație se face acum până la capăt, iar Easy Books pornește singur după ea. Raportează o problemă (Ajutor, Control Shift R). Vocile Supertonic verifică singure placa video și trec pe procesor dacă sunetul iese cu fâșâit. Căutare în bibliotecă (Control F).",
+      "versiune": "0.1.4",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.4/Instaleaza-Easy-Books-0.1.4.exe",
+      "sha256": "0943716c01d123bb0799ab3edb1a789e984ac68ed02a657d945bd1a6cc8e3dd6",
+      "marime": 65923107,
+      "noutati": "Placa de sunet pornește doar cât citește și se oprește singură pe pauză, iar Easy Books consumă mai puțin procesor și mai puțină memorie. Mărcile și numele noi se citesc corect (de exemplu Easy Books, Win-App, Google Drive).",
       "platforma": "windows"
     },
     "la-un-pahar": {
