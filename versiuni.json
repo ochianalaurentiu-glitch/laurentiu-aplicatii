@@ -38,11 +38,11 @@
       ]
     },
     "easy-books-windows": {
-      "versiune": "0.1.5",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.5/Instaleaza-Easy-Books-0.1.5.exe",
-      "sha256": "8099778eb88a9f3feb3f11e041db2cc9b928d8966f8e861fd9c530267f19cdc7",
-      "marime": 66052753,
-      "noutati": "Vocile Piper nu mai taie începutul și sfârșitul propozițiilor, iar toate vocile citesc propozițiile întregi. Reguli noi de citire (unități, monede, semne, titluri, nume). Temă neagră, biblioteca pe rafturi, textul pe o foaie ca tipărit.",
+      "versiune": "0.1.6",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.6/Instaleaza-Easy-Books-0.1.6.exe",
+      "sha256": "9cd46e7911ecdf4003770818cadf593e2e4fb1818aae0e83372c73379c6cc12a",
+      "marime": 66056368,
+      "noutati": "Vocile Supertonic: tonul urcă la sfârșitul întrebărilor cu răspuns da sau nu, iar pauzele după punctuație sunt puțin mai lungi.",
       "platforma": "windows"
     },
     "la-un-pahar": {
