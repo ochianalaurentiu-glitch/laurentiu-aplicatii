@@ -38,11 +38,11 @@
       ]
     },
     "easy-books-windows": {
-      "versiune": "0.1.4",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.4/Instaleaza-Easy-Books-0.1.4.exe",
-      "sha256": "0943716c01d123bb0799ab3edb1a789e984ac68ed02a657d945bd1a6cc8e3dd6",
-      "marime": 65923107,
-      "noutati": "Placa de sunet pornește doar cât citește și se oprește singură pe pauză, iar Easy Books consumă mai puțin procesor și mai puțină memorie. Mărcile și numele noi se citesc corect (de exemplu Easy Books, Win-App, Google Drive).",
+      "versiune": "0.1.5",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.5/Instaleaza-Easy-Books-0.1.5.exe",
+      "sha256": "8099778eb88a9f3feb3f11e041db2cc9b928d8966f8e861fd9c530267f19cdc7",
+      "marime": 66052753,
+      "noutati": "Vocile Piper nu mai taie începutul și sfârșitul propozițiilor, iar toate vocile citesc propozițiile întregi. Reguli noi de citire (unități, monede, semne, titluri, nume). Temă neagră, biblioteca pe rafturi, textul pe o foaie ca tipărit.",
       "platforma": "windows"
     },
     "la-un-pahar": {
