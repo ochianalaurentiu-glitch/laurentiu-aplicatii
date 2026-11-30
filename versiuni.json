@@ -58,15 +58,14 @@
       ]
     },
     "mixer": {
-      "versiune": "6.2.0",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/mixer-6.2.0/Mixer-6.2.0-Universal.pkg",
-      "sha256": "54e256363b5b69ee205069c8f6b5c9e2210e4d6155378b303498dc3d0c25e568",
-      "marime": 4704889,
-      "noutati": "Corecție pentru căștile Beyerdynamic DT 770 Pro (250 Ω), în Setări: înaltele ascuțite mai blânde, doar în căști (ce se transmite în aplicații rămâne neschimbat). Avertisment pentru câștigul prea mare al plăcii.",
+      "versiune": "6.2.1",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/mixer-6.2.1/Mixer-6.2.1-AppleSilicon.pkg",
+      "sha256": "10ac4cf70fd7baff6a410a3514e1ebe07dbbbe6817c20061729b9c26da961841",
+      "marime": 2877488,
+      "noutati": "Doar pentru Mac-urile cu procesor Apple (M1 și mai noi): fără cod Intel, deci fără Rosetta și fără avertismentul macOS 28. Pe Mac-urile cu Intel rămâne versiunea 6.2.0.",
       "macosMinim": "14.2",
       "procesoare": [
-        "arm64",
-        "x86_64"
+        "arm64"
       ]
     },
     "playroom": {
