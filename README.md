@@ -15,7 +15,7 @@ Aplicații pentru Mac, gândite pentru a fi folosite complet cu VoiceOver și ta
 
 ## Instalare
 
-Instalatoarele sunt în secțiunea **Releases** a acestui depozit. Toate merg pe Mac cu Apple Silicon și cu Intel. Setările se deschid cu Comandă + virgulă, în toate.
+Instalatoarele sunt în secțiunea **Releases** a acestui depozit. Toate merg pe Mac cu Apple Silicon; toate în afară de Mixer (de la 6.2.1) merg și pe Mac cu Intel. Setările se deschid cu Comandă + virgulă, în toate.
 
 Pentru o instalare nouă, descarcă **„Instalează … .dmg”** al aplicației. Totul e pe un singur ecran, în limba aleasă:
 în trei taburi alegi limba (româna, limba sistemului sau oricare din cele 24 de limbi ale Uniunii Europene),
