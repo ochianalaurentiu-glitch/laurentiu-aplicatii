@@ -38,11 +38,11 @@
       ]
     },
     "easy-books-windows": {
-      "versiune": "0.1.6",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.6/Instaleaza-Easy-Books-0.1.6.exe",
-      "sha256": "9cd46e7911ecdf4003770818cadf593e2e4fb1818aae0e83372c73379c6cc12a",
-      "marime": 66056368,
-      "noutati": "Vocile Supertonic: tonul urcă la sfârșitul întrebărilor cu răspuns da sau nu, iar pauzele după punctuație sunt puțin mai lungi.",
+      "versiune": "0.1.7",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.7/Instaleaza-Easy-Books-0.1.7.exe",
+      "sha256": "304f3cc35d23a3a758c5ab458d4dbb3f100ca72bb57a6007b3e2fa6f32d4162f",
+      "marime": 66109998,
+      "noutati": "Pronunție mai bună (lider, pline, fund, în jur, baseball, Peacemaker, Gauloises), frazele foarte lungi fără pauze ciudate la mijloc, foșnet discret de pagină întoarsă (se poate opri din Configurări), cartea se pregătește din timp în rafale de 15 minute.",
       "platforma": "windows"
     },
     "la-un-pahar": {
