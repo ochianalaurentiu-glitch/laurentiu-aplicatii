@@ -26,11 +26,11 @@
       ]
     },
     "easy-books": {
-      "versiune": "0.4.4",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.4/Easy-Books-0.4.4-Universal.pkg",
-      "sha256": "e2ad67b8225f9b5d3118a3de37355a01eff4837713f625d4e3c7d8a1bc33e927",
-      "marime": 390885744,
-      "noutati": "Biblioteca pe rafturi: cărțile stau pe rafturi, cu cotorul colorat și titlul scris vertical (în modul grilă). Textul cărții pe o foaie crem, ca tipărit, și temă neagră ca aspect de bază. Coperta se deschide când deschizi o carte. Pauze puțin mai lungi după punctuație. Autori și Colecții în bibliotecă. Regulile de citire la zi.",
+      "versiune": "0.4.5",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.5/Easy-Books-0.4.5-Universal.pkg",
+      "sha256": "3c005c16abaaa767c11f1a4ccf9249e4c89a70b3a08f305729baaed242bcd293",
+      "marime": 390984477,
+      "noutati": "Pronunție mai bună: lider, pline, fund, în jur, baseball, Peacemaker și Gauloises sunt citite corect. Frazele foarte lungi nu mai au pauze ciudate la mijloc. Foșnet discret de pagină întoarsă la fiecare pagină și la capitol nou. Cartea se pregătește din timp în rafale de 15 minute, ca procesorul să lucreze mai rar. Escape închide fereastra de voci și configurări.",
       "macosMinim": "13.0",
       "procesoare": [
         "arm64",
