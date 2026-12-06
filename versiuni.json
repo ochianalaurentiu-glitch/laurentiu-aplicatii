@@ -129,11 +129,11 @@
       ]
     },
     "winapp-windows": {
-      "versiune": "0.11.17",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.11.17/Instaleaza-Win-App-0.11.17.exe",
-      "sha256": "018d88685d0317f27726451f0166d596b25ba889097c79c9cb814615829d38a2",
-      "marime": 90990263,
-      "noutati": "Etichete scrise lângă butoane: Volum, Balans, Trecere lină (acum un glisor mic) și explicația de lângă Înlocuiește lista. Balonul de la maus spune ce face fiecare buton.",
+      "versiune": "0.11.18",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.11.18/Instaleaza-Win-App-0.11.18.exe",
+      "sha256": "9d16af8de97afce64e8f88ab543edc10665f0999330661aaaccdedbcab557825",
+      "marime": 90996652,
+      "noutati": "Hi-Fi: muzica se oprește imediat când închizi Win-App, iar piesa nu mai pornește pentru o clipă pe calculator.",
       "platforma": "windows"
     }
   }
