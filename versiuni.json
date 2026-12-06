@@ -129,11 +129,11 @@
       ]
     },
     "winapp-windows": {
-      "versiune": "0.11.16",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.11.16/Instaleaza-Win-App-0.11.16.exe",
-      "sha256": "568223fdaa78ec890d25750a03673fd798e69ce7aaecc380fe40fa875a0e6e21",
-      "marime": 91001813,
-      "noutati": "Rapoarte de erori anonime, cu acordul tău (le poți opri din Setări). Reparații mici.",
+      "versiune": "0.11.17",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.11.17/Instaleaza-Win-App-0.11.17.exe",
+      "sha256": "018d88685d0317f27726451f0166d596b25ba889097c79c9cb814615829d38a2",
+      "marime": 90990263,
+      "noutati": "Etichete scrise lângă butoane: Volum, Balans, Trecere lină (acum un glisor mic) și explicația de lângă Înlocuiește lista. Balonul de la maus spune ce face fiecare buton.",
       "platforma": "windows"
     }
   }
