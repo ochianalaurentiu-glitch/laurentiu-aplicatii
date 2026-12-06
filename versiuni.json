@@ -117,11 +117,11 @@
       ]
     },
     "winapp": {
-      "versiune": "0.3.25",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.25/Win-App-0.3.25-Universal.pkg",
-      "sha256": "6f5859295d673ecd00445f082c80e090f58e3a57a564759f287b869843aeb4f2",
-      "marime": 8582280,
-      "noutati": "Etichete scrise lângă butoane: Volum, Balans, Trecere lină (acum un glisor mic) și explicația de lângă Înlocuiește lista. Balonul de la maus spune ce face fiecare buton.",
+      "versiune": "0.3.26",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.26/Win-App-0.3.26-Universal.pkg",
+      "sha256": "6ba3e968a905165f10e08c5264b9a1a7d407c941dbde0e5ff2d540e466b0c415",
+      "marime": 8587149,
+      "noutati": "Hi-Fi și Chromecast: muzica se oprește imediat când închizi Win-App (aparatul nu mai cântă mai departe din memoria lui).",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
