@@ -117,11 +117,11 @@
       ]
     },
     "winapp": {
-      "versiune": "0.3.24",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.24/Win-App-0.3.24-Universal.pkg",
-      "sha256": "d78edff388e43df618a07eef719d7c9dd150a34d7e52dad14938db645bc32092",
-      "marime": 8571794,
-      "noutati": "Rapoarte de erori anonime, cu acordul tău (le poți opri din Setări). Reparații mici.",
+      "versiune": "0.3.25",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.25/Win-App-0.3.25-Universal.pkg",
+      "sha256": "6f5859295d673ecd00445f082c80e090f58e3a57a564759f287b869843aeb4f2",
+      "marime": 8582280,
+      "noutati": "Etichete scrise lângă butoane: Volum, Balans, Trecere lină (acum un glisor mic) și explicația de lângă Înlocuiește lista. Balonul de la maus spune ce face fiecare buton.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
