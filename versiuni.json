@@ -13,6 +13,14 @@
         "x86_64"
       ]
     },
+    "adt-windows": {
+      "versiune": "1.5.15",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/adt-windows-1.5.15/Instaleaza-A.D.T-1.5.15.exe",
+      "sha256": "cc4e32871a9a9f270dca2170805bed74c02d3e1dad4061790e80272892688267",
+      "marime": 163224521,
+      "noutati": "Prima versiune A.D.T pentru Windows: caută și descarcă muzică de pe YouTube și SoundCloud, accesibil cu NVDA și JAWS, în 24 de limbi. Se actualizează singur.",
+      "platforma": "windows"
+    },
     "blind-spin": {
       "versiune": "1.8.7",
       "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/blind-spin-1.8.7/Blind-Spin-1.8.7-Universal.pkg",
