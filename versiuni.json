@@ -46,11 +46,11 @@
       ]
     },
     "easy-books-windows": {
-      "versiune": "0.1.7",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.7/Instaleaza-Easy-Books-0.1.7.exe",
-      "sha256": "304f3cc35d23a3a758c5ab458d4dbb3f100ca72bb57a6007b3e2fa6f32d4162f",
-      "marime": 66109998,
-      "noutati": "Pronunție mai bună (lider, pline, fund, în jur, baseball, Peacemaker, Gauloises), frazele foarte lungi fără pauze ciudate la mijloc, foșnet discret de pagină întoarsă (se poate opri din Configurări), cartea se pregătește din timp în rafale de 15 minute.",
+      "versiune": "0.1.8",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.8/Instaleaza-Easy-Books-0.1.8.exe",
+      "sha256": "030042a9c283591c6ebb51b176d0fececec879febd1c690dfe46ec0e26afe7e8",
+      "marime": 66574849,
+      "noutati": "Cărți audio: fila nouă „Cărți audio” (Control 2) cu discoteca — raft cu carcase de CD, import din dosar sau fișiere (și .m4b cu capitole), player mic și mare cu lista capitolelor. Fă cartea audio (Control Shift A): MP3 câte unul pe capitol, cu viteza de lucru aleasă după puterea calculatorului. Procentul conversiei se aude pe rândul cărții. NVDA nu mai bipăie la bara de progres cât citește.",
       "platforma": "windows"
     },
     "la-un-pahar": {
