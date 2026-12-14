@@ -34,11 +34,11 @@
       ]
     },
     "easy-books": {
-      "versiune": "0.4.5",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.5/Easy-Books-0.4.5-Universal.pkg",
-      "sha256": "3c005c16abaaa767c11f1a4ccf9249e4c89a70b3a08f305729baaed242bcd293",
-      "marime": 390984477,
-      "noutati": "Pronunție mai bună: lider, pline, fund, în jur, baseball, Peacemaker și Gauloises sunt citite corect. Frazele foarte lungi nu mai au pauze ciudate la mijloc. Foșnet discret de pagină întoarsă la fiecare pagină și la capitol nou. Cartea se pregătește din timp în rafale de 15 minute, ca procesorul să lucreze mai rar. Escape închide fereastra de voci și configurări.",
+      "versiune": "0.4.6",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.6/Easy-Books-0.4.6-Universal.pkg",
+      "sha256": "0300d5bb83686c2a257006af16da34c0fc118cc9496f79ccbed9ca1572b39ee6",
+      "marime": 391730325,
+      "noutati": "Cărți audio: fila nouă „Cărți audio” cu discoteca (raft cu CD-uri, import din dosar, fișiere sau .m4b cu capitole, player mic și mare). Fă cartea audio (Comandă Shift A): MP3 sau M4A, câte un fișier pe capitol, la viteza normală a vocii, cu creare rapidă (mai multe bucăți deodată). Procentul conversiei se aude pe rândul cărții. Reparată o închidere neașteptată la oprirea conversiei rapide.",
       "macosMinim": "13.0",
       "procesoare": [
         "arm64",
