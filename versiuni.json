@@ -34,11 +34,11 @@
       ]
     },
     "easy-books": {
-      "versiune": "0.4.6",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.6/Easy-Books-0.4.6-Universal.pkg",
-      "sha256": "0300d5bb83686c2a257006af16da34c0fc118cc9496f79ccbed9ca1572b39ee6",
-      "marime": 391730325,
-      "noutati": "Cărți audio: fila nouă „Cărți audio” cu discoteca (raft cu CD-uri, import din dosar, fișiere sau .m4b cu capitole, player mic și mare). Fă cartea audio (Comandă Shift A): MP3 sau M4A, câte un fișier pe capitol, la viteza normală a vocii, cu creare rapidă (mai multe bucăți deodată). Procentul conversiei se aude pe rândul cărții. Reparată o închidere neașteptată la oprirea conversiei rapide.",
+      "versiune": "0.4.7",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.7/Easy-Books-0.4.7-Universal.pkg",
+      "sha256": "9ed7cd8c63a60dbb5662a2ac89445accc40bbf6f5eec253031b79d6e085dda18",
+      "marime": 391752672,
+      "noutati": "Coperta la fiecare piesă: playerul de cărți audio arată coperta întreagă lângă disc, la orice capitol, iar cărțile fără copertă primesc una desenată. Cărțile audio MP3 făcute din cărțile text au coperta în fiecare capitol, ca să apară și în alte playere; la M4A, coperta se pune în dosarul cărții.",
       "macosMinim": "13.0",
       "procesoare": [
         "arm64",
