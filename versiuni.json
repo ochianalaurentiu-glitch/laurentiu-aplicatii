@@ -54,11 +54,11 @@
       ]
     },
     "easy-books-windows": {
-      "versiune": "0.1.9",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.1.9/Instaleaza-Easy-Books-0.1.9.exe",
-      "sha256": "133694d3a048d0aee93454c3e51d5a3137ac6376dabd3aec318a57864b212e59",
-      "marime": 66577950,
-      "noutati": "Coperta la fiecare piesă: playerul de cărți audio arată coperta întreagă lângă disc, la orice capitol, iar cărțile fără copertă primesc una desenată. Cărțile audio MP3 făcute din cărțile text au coperta în fiecare capitol, ca să apară și în alte playere.",
+      "versiune": "0.2.0",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.2.0/Instaleaza-Easy-Books-0.2.0.exe",
+      "sha256": "d035bc5dad94221dce32841a7c9eb88163aa166527f997aee9029d8348392226",
+      "marime": 66572056,
+      "noutati": "Mai rapidă și mai stabilă: fereastra nu se mai oprește la deschiderea cărților, la schimbarea vocii sau la întoarcerea în bibliotecă, folosește mai puțină memorie și se închide imediat.",
       "platforma": "windows"
     },
     "la-un-pahar": {
