@@ -42,11 +42,11 @@
       "platforma": "windows"
     },
     "easy-books": {
-      "versiune": "0.4.7",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.7/Easy-Books-0.4.7-Universal.pkg",
-      "sha256": "9ed7cd8c63a60dbb5662a2ac89445accc40bbf6f5eec253031b79d6e085dda18",
-      "marime": 391752672,
-      "noutati": "Coperta la fiecare piesă: playerul de cărți audio arată coperta întreagă lângă disc, la orice capitol, iar cărțile fără copertă primesc una desenată. Cărțile audio MP3 făcute din cărțile text au coperta în fiecare capitol, ca să apară și în alte playere; la M4A, coperta se pune în dosarul cărții.",
+      "versiune": "0.5.0",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.5.0/Easy-Books-0.5.0-Universal.pkg",
+      "sha256": "4828beac3bb050876f45466f38acd666833e27e44d93af64b563de686a379675",
+      "marime": 398154709,
+      "noutati": "Animație de deschidere: o carte pe o masă, sub o fereastră deschisă de vânt, se răsfoiește și se preface într-un porumbel alb care zboară în noapte, cu sunete adevărate; se sare cu orice tastă, iar VoiceOver o descrie. Cont La un pahar de vorbă (Cmd+Shift+K): locul din fiecare carte rămâne același pe Mac și pe Windows. Mai rapidă și mai stabilă la importuri mari.",
       "macosMinim": "13.0",
       "procesoare": [
         "arm64",
@@ -54,11 +54,11 @@
       ]
     },
     "easy-books-windows": {
-      "versiune": "0.2.0",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.2.0/Instaleaza-Easy-Books-0.2.0.exe",
-      "sha256": "d035bc5dad94221dce32841a7c9eb88163aa166527f997aee9029d8348392226",
-      "marime": 66572056,
-      "noutati": "Mai rapidă și mai stabilă: fereastra nu se mai oprește la deschiderea cărților, la schimbarea vocii sau la întoarcerea în bibliotecă, folosește mai puțină memorie și se închide imediat.",
+      "versiune": "0.3.0",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-windows-0.3.0/Instaleaza-Easy-Books-0.3.0.exe",
+      "sha256": "a8fa378dff459284ff116456297a63490fbf1b1af7df4fd847e1a7e1d32efd23",
+      "marime": 73006357,
+      "noutati": "Animație de deschidere: o carte pe o masă, sub o fereastră deschisă de vânt, se răsfoiește și se preface într-un porumbel alb care zboară în noapte, cu sunete adevărate; se sare cu orice tastă, iar NVDA o descrie la sfârșit. Cont La un pahar de vorbă (Ctrl+Shift+K): locul din fiecare carte rămâne același pe Windows și pe Mac.",
       "platforma": "windows"
     },
     "la-un-pahar": {
