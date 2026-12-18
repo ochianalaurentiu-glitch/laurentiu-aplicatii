@@ -22,11 +22,11 @@
       "platforma": "windows"
     },
     "blind-spin": {
-      "versiune": "1.8.8",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/blind-spin-1.8.8/Blind-Spin-1.8.8-Universal.pkg",
-      "sha256": "abe1aaf0b864f9adab722a48aca268eb08da5ccb3a60bd8938a330fcad19b5fe",
-      "marime": 254901229,
-      "noutati": "Intro nou la Option 9: „I'm your DJ”. Interfața mai ușoară pentru procesor la mixaje lungi și grele. Reparată o închidere neașteptată la ieșirea din buclă.",
+      "versiune": "1.8.9",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/blind-spin-1.8.9/Blind-Spin-1.8.9-Universal.pkg",
+      "sha256": "5b93c55e6de1cc193bb6c0dd2d369969340cf60deaee2de1328e3bfd26889fcb",
+      "marime": 254921702,
+      "noutati": "Intro nou la Option 9: „I'm your DJ”. Interfața mai ușoară la mixaje grele. Reparată o închidere neașteptată la ieșirea din buclă. Rapoartele de erori anunță acum și înghețurile ferestrei și golurile de sunet.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
