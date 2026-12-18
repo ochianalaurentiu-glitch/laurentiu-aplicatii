@@ -133,11 +133,11 @@
       ]
     },
     "winapp": {
-      "versiune": "0.3.26",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.26/Win-App-0.3.26-Universal.pkg",
-      "sha256": "6ba3e968a905165f10e08c5264b9a1a7d407c941dbde0e5ff2d540e466b0c415",
-      "marime": 8587149,
-      "noutati": "Hi-Fi și Chromecast: muzica se oprește imediat când închizi Win-App (aparatul nu mai cântă mai departe din memoria lui).",
+      "versiune": "0.3.27",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.27/Win-App-0.3.27-Universal.pkg",
+      "sha256": "820cf94cada76ec43ea85634634d44dc94bb2e12655540b753f2f66c79f023cd",
+      "marime": 8637163,
+      "noutati": "Mai rapid și mai ușor cu listele mari: memoria folosită e cam la jumătate, piesele pornesc mai repede, adăugarea și sortarea în liste de mii de piese nu mai blochează aplicația.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
