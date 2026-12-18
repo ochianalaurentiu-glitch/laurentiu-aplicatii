@@ -33,6 +33,14 @@
         "x86_64"
       ]
     },
+    "blind-spin-windows": {
+      "versiune": "1.0.0",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/blind-spin-windows-1.0.0/Instaleaza-Blind-Spin-1.0.0.exe",
+      "sha256": "a0dfbc7dfb62e37499787800bc7a7c9039f9e9ed31c7be7063b0ef24b20ce714",
+      "marime": 159879767,
+      "noutati": "Prima versiune Blind Spin pentru Windows: masă de DJ accesibilă cu NVDA și JAWS, cu Auto DJ, treceri automate, efecte, despărțire în straturi și intro-ul „I'm your DJ”, în 24 de limbi. Se actualizează singură.",
+      "platforma": "windows"
+    },
     "easy-books": {
       "versiune": "0.4.7",
       "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.4.7/Easy-Books-0.4.7-Universal.pkg",
