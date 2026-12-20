@@ -133,11 +133,11 @@
       ]
     },
     "winapp": {
-      "versiune": "0.3.32",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.32/Win-App-0.3.32-Universal.pkg",
-      "sha256": "55257358ed4488e79e4b364af4a79a372c2c146102c555a5bad24afc30f885d6",
-      "marime": 8886341,
-      "noutati": "AutoMix mai profesionist: află tonalitatea pieselor și, când nu se potrivesc, le suprapune doar câteva bătăi, ca să nu sune fals; când ambele piese au voce, suprapunerea e mai scurtă; trecerea pe ritm pornește la schimbarea de secțiune. Piesele cu ritm apropiat se mixează mereu pe bătăi. Reparat: reverberația care rămânea agățată după o trecere (acum scoasă din treceri); la Ecou piesa nouă intră fără pauză. BPM-ul apare și pe afișaj, lângă titlu și la calitate.",
+      "versiune": "0.3.33",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.33/Win-App-0.3.33-Universal.pkg",
+      "sha256": "02b81b31f1d6db8dbdda19ecb35deabffb851ee258ac136849c41e5c23e8a64a",
+      "marime": 8902394,
+      "noutati": "Tonalitatea pieselor: se află odată cu BPM-ul și apare în listă, pe afișaj și la calitate. Butonul Sortare de pe aparat are 4 poziții: fără sortare, după BPM, după tonalitate, după BPM și tonalitate (Control Shift 4). Cu AutoMix pornit, și piesa aleasă de tine din listă intră prin mix. Mai puțină memorie folosită și aplicația mai liberă cât se află ritmul. Reparat: volumul boxei AirPlay nu mai e suprascris în timpul mixării, îl poți da de pe boxă. Scoase intrările Muzică în rețea și Muzică din cloud.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
