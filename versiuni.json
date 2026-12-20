@@ -133,11 +133,11 @@
       ]
     },
     "winapp": {
-      "versiune": "0.3.31",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.31/Win-App-0.3.31-Universal.pkg",
-      "sha256": "ff38de00dd46f0759a468fa5587a627664ed2427ac519467270f8cf9a4b93d9b",
-      "marime": 8859064,
-      "noutati": "AutoMix, ca la Apple Music: trece singur de la o piesă la alta, pe ritm, cu potrivirea bătăilor, schimbul de bas și săritul introurilor liniștite, sau cu una din trecerile de DJ: ecou, filtru, reverberație, tăietură, vâjâit și, mai rar, bucla, frâna de vinil și discul rotit înapoi. În Setări → Audio alegi cât de îndrăzneț e (Discret, Obișnuit, Spectaculos). Cu AutoMix pornit, tasta Următoarea mixează și ea, pe bătaie. Rotița Trecere are acum toate modurile: fără trecere, trecere lină de 1–12 secunde sau AutoMix (tastele paranteze pătrate merg prin ele). La fiecare piesă se vede ritmul (BPM), iar lista se poate sorta după BPM, cu butonul cu metronom de pe deck. Posturile de radio din România se aduc singure la zi la pornire. Mai stabil sub încărcare: memorie mai puțină și mai puține opriri la schimbări foarte dese de piesă.",
+      "versiune": "0.3.32",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.32/Win-App-0.3.32-Universal.pkg",
+      "sha256": "55257358ed4488e79e4b364af4a79a372c2c146102c555a5bad24afc30f885d6",
+      "marime": 8886341,
+      "noutati": "AutoMix mai profesionist: află tonalitatea pieselor și, când nu se potrivesc, le suprapune doar câteva bătăi, ca să nu sune fals; când ambele piese au voce, suprapunerea e mai scurtă; trecerea pe ritm pornește la schimbarea de secțiune. Piesele cu ritm apropiat se mixează mereu pe bătăi. Reparat: reverberația care rămânea agățată după o trecere (acum scoasă din treceri); la Ecou piesa nouă intră fără pauză. BPM-ul apare și pe afișaj, lângă titlu și la calitate.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
