@@ -145,11 +145,11 @@
       ]
     },
     "winapp-windows": {
-      "versiune": "0.11.18",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.11.18/Instaleaza-Win-App-0.11.18.exe",
-      "sha256": "9d16af8de97afce64e8f88ab543edc10665f0999330661aaaccdedbcab557825",
-      "marime": 90996652,
-      "noutati": "Hi-Fi: muzica se oprește imediat când închizi Win-App, iar piesa nu mai pornește pentru o clipă pe calculator.",
+      "versiune": "0.12.0",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.12.0/Instaleaza-Win-App-0.12.0.exe",
+      "sha256": "604e52a546d01273faee32064415fb42d3bf766de0d698990f7fc9d3cb7146b2",
+      "marime": 91057136,
+      "noutati": "AutoMix: ultima poziție a butonului Trecere trece singur de la o piesă la alta, ca un DJ: pe ritm, cu potrivirea bătăilor și a tonalității, sau cu ecou, filtru, tăietură, vâjâit, buclă, frâna de vinil și discul rotit înapoi. În Setări, Audio alegi cât de îndrăzneț e. Tasta Următoarea mixează și ea. Tastele paranteză pătrată mută Trecerea, M pornește AutoMix. BPM-ul fiecărei piese apare în listă și pe afișaj; butonul BPM de pe deck (Control Shift 4) sortează lista după ritm. Radiourile din România se aduc singure la zi.",
       "platforma": "windows"
     }
   }
