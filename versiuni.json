@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "1.2",
-      "cod": 12,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.2/BusLive-1.2.apk",
-      "sha256": "707ae49d7d2435ba5ef31cbc60ec48334ab858d286da5cdff2fb9afa22b0b339",
-      "marime": 3711629,
-      "noutati": "Numele stațiilor cu diacritice (Piața, Școala, Șelimbăr, Râului…). Căutarea găsește stațiile cu sau fără diacritice și înțelege cuvinte în engleză (square, school, hospital…). Simboluri pe filele de sus. TalkBack spune „Autobuz” la fiecare linie.",
-      "noutatiEn": "Stop names with Romanian diacritics. Search finds stops with or without diacritics and understands English words (square, school, hospital…). Symbols on the top tabs. TalkBack says Bus before every line.",
+      "versiune": "1.3",
+      "cod": 13,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.3/BusLive-1.3.apk",
+      "sha256": "beeb2d95a3e1c07dc47f2731ee5c7a68cf2949a66c216e83384fe6fe3a0edeb9",
+      "marime": 3714761,
+      "noutati": "Notificare pe telefon când apare o versiune nouă de BusLive (sunet scurt și vibrație); atinsă, te duce în Setări, Actualizare. Plus tot ce a adus 1.2: diacritice la stații, căutare cu sau fără diacritice și în engleză, simboluri pe file.",
+      "noutatiEn": "A phone notification when a new BusLive version is out (short sound and vibration); tap it to open Settings, Update. Plus everything in 1.2: diacritics in stop names, search with or without diacritics and in English, symbols on the tabs.",
       "platforma": "android"
     },
     "easy-books": {
