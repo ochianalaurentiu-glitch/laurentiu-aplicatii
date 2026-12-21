@@ -41,6 +41,16 @@
       "noutati": "Prima versiune Blind Spin pentru Windows: masă de DJ accesibilă cu NVDA și JAWS, cu Auto DJ, treceri automate, efecte, despărțire în straturi și intro-ul „I'm your DJ”, în 24 de limbi. Se actualizează singură.",
       "platforma": "windows"
     },
+    "buslive-android": {
+      "versiune": "1.1",
+      "cod": 11,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.1/BusLive-1.1.apk",
+      "sha256": "38cd6fc14883cda24a1b0dc78111de314024da6320a2ee9511f5bbbe14ff982b",
+      "marime": 3703817,
+      "noutati": "Setări noi (rotița din dreapta sus): sunete și notificări, afișare, informații, limbă română sau engleză, actualizare. Emoji cu autobuz la fiecare linie. Scurtături pe pictogramă, întârzieri față de orar, notificare înainte de ultimul autobuz, anunț de coborâre cu 30 de secunde înainte, vibrație în stațiile de la Favorite.",
+      "noutatiEn": "New Settings (gear at top right): sounds and notifications, display, information, Romanian or English, update. Bus emoji on every line. Icon shortcuts, delays against the timetable, last bus notification, get-off alert 30 seconds before your stop, vibration at favourite stops.",
+      "platforma": "android"
+    },
     "easy-books": {
       "versiune": "0.5.0",
       "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/easy-books-0.5.0/Easy-Books-0.5.0-Universal.pkg",
