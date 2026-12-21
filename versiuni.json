@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "1.1",
-      "cod": 11,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.1/BusLive-1.1.apk",
-      "sha256": "38cd6fc14883cda24a1b0dc78111de314024da6320a2ee9511f5bbbe14ff982b",
-      "marime": 3703817,
-      "noutati": "Setări noi (rotița din dreapta sus): sunete și notificări, afișare, informații, limbă română sau engleză, actualizare. Emoji cu autobuz la fiecare linie. Scurtături pe pictogramă, întârzieri față de orar, notificare înainte de ultimul autobuz, anunț de coborâre cu 30 de secunde înainte, vibrație în stațiile de la Favorite.",
-      "noutatiEn": "New Settings (gear at top right): sounds and notifications, display, information, Romanian or English, update. Bus emoji on every line. Icon shortcuts, delays against the timetable, last bus notification, get-off alert 30 seconds before your stop, vibration at favourite stops.",
+      "versiune": "1.2",
+      "cod": 12,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.2/BusLive-1.2.apk",
+      "sha256": "707ae49d7d2435ba5ef31cbc60ec48334ab858d286da5cdff2fb9afa22b0b339",
+      "marime": 3711629,
+      "noutati": "Numele stațiilor cu diacritice (Piața, Școala, Șelimbăr, Râului…). Căutarea găsește stațiile cu sau fără diacritice și înțelege cuvinte în engleză (square, school, hospital…). Simboluri pe filele de sus. TalkBack spune „Autobuz” la fiecare linie.",
+      "noutatiEn": "Stop names with Romanian diacritics. Search finds stops with or without diacritics and understands English words (square, school, hospital…). Symbols on the top tabs. TalkBack says Bus before every line.",
       "platforma": "android"
     },
     "easy-books": {
