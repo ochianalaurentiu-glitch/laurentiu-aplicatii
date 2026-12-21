@@ -133,11 +133,11 @@
       ]
     },
     "winapp": {
-      "versiune": "0.3.33",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.33/Win-App-0.3.33-Universal.pkg",
-      "sha256": "02b81b31f1d6db8dbdda19ecb35deabffb851ee258ac136849c41e5c23e8a64a",
-      "marime": 8902394,
-      "noutati": "Tonalitatea pieselor: se află odată cu BPM-ul și apare în listă, pe afișaj și la calitate. Butonul Sortare de pe aparat are 4 poziții: fără sortare, după BPM, după tonalitate, după BPM și tonalitate (Control Shift 4). Cu AutoMix pornit, și piesa aleasă de tine din listă intră prin mix. Mai puțină memorie folosită și aplicația mai liberă cât se află ritmul. Reparat: volumul boxei AirPlay nu mai e suprascris în timpul mixării, îl poți da de pe boxă. Scoase intrările Muzică în rețea și Muzică din cloud.",
+      "versiune": "0.3.34",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.34/Win-App-0.3.34-Universal.pkg",
+      "sha256": "f066dfe881384fb60f83763a5c901c29801db899681df15c58ebc0e902510477",
+      "marime": 8903512,
+      "noutati": "Butoanele de pe aparat își spun doar numele, fără explicații (explicațiile rămân în balonul de la mouse). Volumul își spune nivelul când îl schimbi pe buton, iar Trecerea spune secundele sau AutoMix.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
