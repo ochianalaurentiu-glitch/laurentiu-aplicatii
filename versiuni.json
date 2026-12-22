@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "1.4",
-      "cod": 14,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.4/BusLive-1.4.apk",
-      "sha256": "2dbd000f72e42e9293c811a8a9bddf9194a7d05584ee99c5f93ef15709676007",
-      "marime": 3716789,
-      "noutati": "Diacritice corecte peste tot, și în orar (Moș Crăciun, Poplăcii, Vulpări…). Liniile cu autobuze electrice (3, 5, 13, 20, 21 și cele de la 500 în sus) au semn, iar la sosire notificarea spune „autobuz electric”, ca să nu aștepți zgomot de motor. Notificarea „e în stație” dispare singură după 30 de secunde, iar cea de pe drum se poate da la o parte.",
-      "noutatiEn": "Correct Romanian diacritics everywhere, including the timetable. Lines with electric buses (3, 5, 13, 20, 21 and 500 and up) are marked, and the arrival notification says electric bus, so you do not wait for engine noise. The at-the-stop notification disappears by itself after 30 seconds, and the on-the-way one can be dismissed.",
+      "versiune": "1.5",
+      "cod": 15,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.5/BusLive-1.5.apk",
+      "sha256": "4c8034140284a312e6ce0e350a2565ff801346edaf9e7ab6aadb2aecfbf7d474",
+      "marime": 3719213,
+      "noutati": "Numele stațiilor și ale destinațiilor sunt scrise întregi, fără prescurtări, ca TalkBack să le citească bine: Bulevardul General Vasile Milea, General Grigore Bălan, Maior Octavian Niță, Pictor Nicolae Brana, Mihail Kogălniceanu, Cabana Mai - Curmătură și altele. Reparate și câteva greșeli de scriere (Bielz, Târgul Fânului, Mihai Viteazul).",
+      "noutatiEn": "Stop and destination names are written in full, without abbreviations, so TalkBack reads them well (for example Bulevardul General Vasile Milea, Mihail Kogălniceanu). A few misspelled names are fixed too.",
       "platforma": "android"
     },
     "easy-books": {
