@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "2.2",
-      "cod": 22,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-2.2/BusLive-2.2.apk",
-      "sha256": "1e22945e232247d63cb8f9050104663d610f6160d4bac0f0143d6aefd79b321f",
-      "marime": 3375081,
-      "noutati": "Harta traseului la fiecare stație și linie, iar stațiile citite pe rând spun unde e autobuzul. „Cum ajung la…” găsește autobuzele directe. Fără internet vezi orele din orarul Tursib, salvat pe telefon. Aspect nou, cu filele jos și temă automată, închisă sau deschisă. Balon opțional cu autobuzul urmărit. Căutare cu prescurtări și în engleză. Claxon mai scurt și mai încet.",
-      "noutatiEn": "Route map for every stop and line, and the stops read one by one say where the bus is. \"How to get to\" finds direct buses. Without internet you see the Tursib timetable saved on the phone. New look, with the tabs at the bottom and an automatic, dark or light theme. Optional bubble with the followed bus. Search understands abbreviations and English words. Shorter, quieter horn.",
+      "versiune": "2.3",
+      "cod": 23,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-2.3/BusLive-2.3.apk",
+      "sha256": "1b31bff754b22d31b423f99ed6e95127a31d74b1497ac9ba2c2d6e1a0bef3051",
+      "marime": 3383393,
+      "noutati": "Culori vii: fiecare autobuz are cardul în culoarea liniei lui, iar stațiile au culori diferite. Liniile profesionale nu mai sunt negre sau gri. Pe hartă, autobuzul e un punct mai mare, cu un vârf spre direcția de mers, iar cel urmărit are inel galben.",
+      "noutatiEn": "Vivid colours: each bus card has the colour of its line, and the stops have different colours. The professional lines are no longer black or grey. On the map, the bus is a larger dot with a tip showing its direction, and the followed bus has a yellow ring.",
       "platforma": "android"
     },
     "easy-books": {
