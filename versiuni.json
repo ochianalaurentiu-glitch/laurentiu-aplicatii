@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "1.6",
-      "cod": 16,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.6/BusLive-1.6.apk",
-      "sha256": "ac37c5ea40772f6dad24bbb7e6698daf50f27436d8e053ff03a69ba1588fcd9b",
-      "marime": 3721617,
-      "noutati": "Stațiile care poartă nume de oameni spun acum și ce au fost: Profesor Aron Pumnul, Poet Gheorghe Asachi, Istoric Nicolae Iorga, Inginer Henri Coandă, Compozitor Gheorghe Dima, Arhitecta Irina Rosetti și alții. La căutare merge în continuare și numele scurt.",
-      "noutatiEn": "Stops named after people now also say who they were (professor, poet, historian, engineer, composer, architect and so on). Searching by the short name still works.",
+      "versiune": "2.2",
+      "cod": 22,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-2.2/BusLive-2.2.apk",
+      "sha256": "1e22945e232247d63cb8f9050104663d610f6160d4bac0f0143d6aefd79b321f",
+      "marime": 3375081,
+      "noutati": "Harta traseului la fiecare stație și linie, iar stațiile citite pe rând spun unde e autobuzul. „Cum ajung la…” găsește autobuzele directe. Fără internet vezi orele din orarul Tursib, salvat pe telefon. Aspect nou, cu filele jos și temă automată, închisă sau deschisă. Balon opțional cu autobuzul urmărit. Căutare cu prescurtări și în engleză. Claxon mai scurt și mai încet.",
+      "noutatiEn": "Route map for every stop and line, and the stops read one by one say where the bus is. \"How to get to\" finds direct buses. Without internet you see the Tursib timetable saved on the phone. New look, with the tabs at the bottom and an automatic, dark or light theme. Optional bubble with the followed bus. Search understands abbreviations and English words. Shorter, quieter horn.",
       "platforma": "android"
     },
     "easy-books": {
