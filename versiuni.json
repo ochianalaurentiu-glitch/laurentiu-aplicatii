@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "1.5",
-      "cod": 15,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.5/BusLive-1.5.apk",
-      "sha256": "4c8034140284a312e6ce0e350a2565ff801346edaf9e7ab6aadb2aecfbf7d474",
-      "marime": 3719213,
-      "noutati": "Numele stațiilor și ale destinațiilor sunt scrise întregi, fără prescurtări, ca TalkBack să le citească bine: Bulevardul General Vasile Milea, General Grigore Bălan, Maior Octavian Niță, Pictor Nicolae Brana, Mihail Kogălniceanu, Cabana Mai - Curmătură și altele. Reparate și câteva greșeli de scriere (Bielz, Târgul Fânului, Mihai Viteazul).",
-      "noutatiEn": "Stop and destination names are written in full, without abbreviations, so TalkBack reads them well (for example Bulevardul General Vasile Milea, Mihail Kogălniceanu). A few misspelled names are fixed too.",
+      "versiune": "1.6",
+      "cod": 16,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.6/BusLive-1.6.apk",
+      "sha256": "ac37c5ea40772f6dad24bbb7e6698daf50f27436d8e053ff03a69ba1588fcd9b",
+      "marime": 3721617,
+      "noutati": "Stațiile care poartă nume de oameni spun acum și ce au fost: Profesor Aron Pumnul, Poet Gheorghe Asachi, Istoric Nicolae Iorga, Inginer Henri Coandă, Compozitor Gheorghe Dima, Arhitecta Irina Rosetti și alții. La căutare merge în continuare și numele scurt.",
+      "noutatiEn": "Stops named after people now also say who they were (professor, poet, historian, engineer, composer, architect and so on). Searching by the short name still works.",
       "platforma": "android"
     },
     "easy-books": {
