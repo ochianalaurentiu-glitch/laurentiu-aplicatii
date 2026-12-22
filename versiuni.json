@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "1.3",
-      "cod": 13,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.3/BusLive-1.3.apk",
-      "sha256": "beeb2d95a3e1c07dc47f2731ee5c7a68cf2949a66c216e83384fe6fe3a0edeb9",
-      "marime": 3714761,
-      "noutati": "Notificare pe telefon când apare o versiune nouă de BusLive (sunet scurt și vibrație); atinsă, te duce în Setări, Actualizare. Plus tot ce a adus 1.2: diacritice la stații, căutare cu sau fără diacritice și în engleză, simboluri pe file.",
-      "noutatiEn": "A phone notification when a new BusLive version is out (short sound and vibration); tap it to open Settings, Update. Plus everything in 1.2: diacritics in stop names, search with or without diacritics and in English, symbols on the tabs.",
+      "versiune": "1.4",
+      "cod": 14,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-1.4/BusLive-1.4.apk",
+      "sha256": "2dbd000f72e42e9293c811a8a9bddf9194a7d05584ee99c5f93ef15709676007",
+      "marime": 3716789,
+      "noutati": "Diacritice corecte peste tot, și în orar (Moș Crăciun, Poplăcii, Vulpări…). Liniile cu autobuze electrice (3, 5, 13, 20, 21 și cele de la 500 în sus) au semn, iar la sosire notificarea spune „autobuz electric”, ca să nu aștepți zgomot de motor. Notificarea „e în stație” dispare singură după 30 de secunde, iar cea de pe drum se poate da la o parte.",
+      "noutatiEn": "Correct Romanian diacritics everywhere, including the timetable. Lines with electric buses (3, 5, 13, 20, 21 and 500 and up) are marked, and the arrival notification says electric bus, so you do not wait for engine noise. The at-the-stop notification disappears by itself after 30 seconds, and the on-the-way one can be dismissed.",
       "platforma": "android"
     },
     "easy-books": {
