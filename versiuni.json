@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "2.4",
-      "cod": 24,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-2.4/BusLive-2.4.apk",
-      "sha256": "40b7c47a85b85baf26697bd51f30020746ec037a2e4cd16298be36ea9a8f34b7",
-      "marime": 3383989,
-      "noutati": "Anunțul „Ești în stația…”, pentru stațiile de la Favorite, vine o singură dată la sosire și din nou doar dacă ai lipsit cel puțin o oră. Notificarea lui dispare singură după 2 minute.",
-      "noutatiEn": "The \"You are at…\" alert for favourite stops comes only once when you arrive, and again only if you were away for at least an hour. Its notification goes away by itself after 2 minutes.",
+      "versiune": "2.8",
+      "cod": 28,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-2.8/BusLive-2.8.apk",
+      "sha256": "6753816293fd351d8eb7f283ffff8899aa0fea8c04207397a2730640e9c19217",
+      "marime": 4162885,
+      "noutati": "Program de sărbători Tursib. „Unde merg” cu plecare, destinație și schimb de autobuz, cu anunțuri pe tot drumul. Rute favorite, cu nume și ruta inversă. Anunț cu aproximativ 30 de secunde înainte să vină autobuzul, cinci teme de sunet, vibrații care urmează sunetul. Poți urmări până la trei autobuze deodată. Aspect nou, cu pictograme și culori. Căutarea e mai rapidă și nu mai închide aplicația.",
+      "noutatiEn": "Tursib holiday timetable. \"Where to\" with start, destination and bus changes, with alerts all the way. Favourite routes with names and reverse route. An alert about 30 seconds before the bus arrives, five sound themes, vibration that follows the sound. Follow up to three buses at once. New look with icons and colours. Search is faster and no longer closes the app.",
       "platforma": "android"
     },
     "easy-books": {
