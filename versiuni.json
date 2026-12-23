@@ -155,11 +155,11 @@
       ]
     },
     "winapp-windows": {
-      "versiune": "0.12.2",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.12.2/Instaleaza-Win-App-0.12.2.exe",
-      "sha256": "83ae087c0d6345f876120aa45bccbe36ec2c2eaeb45e524168d649ae2ed03985",
-      "marime": 91087676,
-      "noutati": "Butoanele își spun doar numele, fără explicații. Volumul își spune procentul când îl schimbi pe buton, iar Trecerea spune secundele, oprită sau AutoMix.",
+      "versiune": "0.12.3",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.12.3/Instaleaza-Win-App-0.12.3.exe",
+      "sha256": "1e897bccaa84b9acdbb8cdd9b97a82484a17bb3de89e07034e7eccb726252fdc",
+      "marime": 91073985,
+      "noutati": "Butoanele își spun doar numele: cititorul de ecran nu mai citește și explicația din balonul de la maus.",
       "platforma": "windows"
     }
   }
