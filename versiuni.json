@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "2.8",
-      "cod": 28,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-2.8/BusLive-2.8.apk",
-      "sha256": "6753816293fd351d8eb7f283ffff8899aa0fea8c04207397a2730640e9c19217",
-      "marime": 4162885,
-      "noutati": "Program de sărbători Tursib. „Unde merg” cu plecare, destinație și schimb de autobuz, cu anunțuri pe tot drumul. Rute favorite, cu nume și ruta inversă. Anunț cu aproximativ 30 de secunde înainte să vină autobuzul, cinci teme de sunet, vibrații care urmează sunetul. Poți urmări până la trei autobuze deodată. Aspect nou, cu pictograme și culori. Căutarea e mai rapidă și nu mai închide aplicația.",
-      "noutatiEn": "Tursib holiday timetable. \"Where to\" with start, destination and bus changes, with alerts all the way. Favourite routes with names and reverse route. An alert about 30 seconds before the bus arrives, five sound themes, vibration that follows the sound. Follow up to three buses at once. New look with icons and colours. Search is faster and no longer closes the app.",
+      "versiune": "2.9",
+      "cod": 29,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-2.9/BusLive-2.9.apk",
+      "sha256": "fa48ff49950cda1b13a63d343389153988b6f36719a5a7df4ea5cd39a1705aa9",
+      "marime": 4026805,
+      "noutati": "Sunete mult mai ușor de auzit pe stradă și din buzunar. Când vine autobuzul auzi un clopot de tramvai, mai lung. Claxonul din stație și claxonul dublu de la coborâre sunt aceleași, dar mult mai tari. Toate temele de sunet au aceeași tărie, iar vibrațiile urmează sunetele noi.",
+      "noutatiEn": "Sounds that are much easier to hear in the street and from your pocket. A longer tram bell tells you the bus is coming. The horn at the stop and the double horn before you get off are the same, but much louder. All sound themes are equally loud, and the vibration follows the new sounds.",
       "platforma": "android"
     },
     "easy-books": {
