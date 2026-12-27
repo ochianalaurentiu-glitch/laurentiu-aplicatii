@@ -155,13 +155,13 @@
       ]
     },
     "winapp-android": {
-      "versiune": "0.7.2",
-      "cod": 10,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.7.2/Win-App-0.7.2.apk",
-      "sha256": "72bbb94d5d2a20541365d5b5234af65af30267fe041ec9f376906f197c03cab0",
-      "marime": 6569207,
-      "noutati": "Butonul Înapoi e acum pe toate paginile. Din Redare te duce la lista din care ai pornit piesa, direct pe piesa care cântă, iar din celelalte file te duce la Redare. Butonul Înapoi al telefonului face același lucru. Cu telefonul culcat, titlurile lungi nu mai împing butonul Redă afară din ecran.",
-      "noutatiEn": "The Back button is now on every page. From Player it takes you to the list where you started the song, right on the song that is playing; from the other tabs it takes you to Player. The phone's own Back button does the same. With the phone on its side, long titles no longer push the Play button off the screen.",
+      "versiune": "0.8",
+      "cod": 11,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8/Win-App-0.8.apk",
+      "sha256": "d84636e500d4d863e4e397cc1e754b6d4db9eaad3093a285b623221a6a4e2c3f",
+      "marime": 6602147,
+      "noutati": "Nou: vibrații după muzică. Simți în mână tobele, basul, vocea și melodia, în același timp cu sunetul. Le pornești din Setări, la „Vibrații după muzică”, unde alegi felul și tăria și dacă să crească odată cu volumul. Merg doar când muzica se aude în difuzorul telefonului, nu și la radio. Cât de fin se simt depinde de motorul de vibrații al telefonului.",
+      "noutatiEn": "New: music haptics. Feel the drums, bass, voice and melody in your hand, in time with the sound. Turn them on in Settings, under \"Music haptics\", where you choose the style, the strength and whether they grow with the volume. They work only when music plays on the phone speaker, and not for radio. How fine they feel depends on your phone's vibration motor.",
       "platforma": "android"
     },
     "winapp-windows": {
