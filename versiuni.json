@@ -155,13 +155,13 @@
       ]
     },
     "winapp-android": {
-      "versiune": "0.8",
-      "cod": 11,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8/Win-App-0.8.apk",
-      "sha256": "d84636e500d4d863e4e397cc1e754b6d4db9eaad3093a285b623221a6a4e2c3f",
-      "marime": 6602147,
-      "noutati": "Nou: vibrații după muzică. Simți în mână tobele, basul, vocea și melodia, în același timp cu sunetul. Le pornești din Setări, la „Vibrații după muzică”, unde alegi felul și tăria și dacă să crească odată cu volumul. Merg doar când muzica se aude în difuzorul telefonului, nu și la radio. Cât de fin se simt depinde de motorul de vibrații al telefonului.",
-      "noutatiEn": "New: music haptics. Feel the drums, bass, voice and melody in your hand, in time with the sound. Turn them on in Settings, under \"Music haptics\", where you choose the style, the strength and whether they grow with the volume. They work only when music plays on the phone speaker, and not for radio. How fine they feel depends on your phone's vibration motor.",
+      "versiune": "0.8.1",
+      "cod": 12,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.1/Win-App-0.8.1.apk",
+      "sha256": "2e855c2cd2a8292c9c71b2ee6c7a41b905a4ace80a0dd5da98df705538bcada3",
+      "marime": 6602028,
+      "noutati": "Vibrațiile după muzică au acum un buton pornit/oprit la îndemână: în pagina Redare și în playerul de pe ecranul blocat. Tăria lor urmează volumul: fine când e încet, pline când e tare. În Setări a rămas un singur întrerupător. Merg doar pe difuzorul telefonului, nu și la radio.",
+      "noutatiEn": "Music haptics now have a handy on/off button: on the Player page and in the lock screen player. Their strength follows the volume: gentle when it is low, full when it is high. Settings now has a single switch. They work only on the phone speaker, and not for radio.",
       "platforma": "android"
     },
     "winapp-windows": {
