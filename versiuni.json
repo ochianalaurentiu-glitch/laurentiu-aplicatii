@@ -154,6 +154,16 @@
         "x86_64"
       ]
     },
+    "winapp-android": {
+      "versiune": "0.7.1",
+      "cod": 9,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.7.1/Win-App-0.7.1.apk",
+      "sha256": "c5890fd1a63e39838be08afbe2bb9ca32b18fed33022241f474328e0d03db4a0",
+      "marime": 6565959,
+      "noutati": "Prima versiune Win-App pentru Android, făcută pentru TalkBack. Redă muzica din telefon, de pe stick USB, din Google Drive și din rețeaua de acasă, inclusiv formate rare: DSD, APE, WavPack, Musepack, Speex și module. Radio din toată lumea, cu posturile românești aduse singure la zi. AutoMix leagă piesele ca un DJ, după ritm și tonalitate. Egalizator de 10 benzi cu presetări, balans și vumetre. Trimite muzica la boxe și televizoare AirPlay, Chromecast și Hi-Fi. Liste, favorite, semne de carte și temporizator. Mai multe fețe, de la modern la metal cu șuruburi, pe telefoane, pliabile și tablete. În română și engleză. Se actualizează din aplicație.",
+      "noutatiEn": "The first Win-App for Android, made for TalkBack. It plays music from your phone, a USB stick, Google Drive and your home network, including rare formats: DSD, APE, WavPack, Musepack, Speex and modules. Radio from all over the world, with Romanian stations kept up to date. AutoMix joins songs like a DJ, by rhythm and key. 10-band equalizer with presets, balance and level meters. Sends music to AirPlay, Chromecast and Hi-Fi speakers and TVs. Playlists, favourites, bookmarks and a sleep timer. Several looks, from modern to metal with screws, on phones, foldables and tablets. In Romanian and English. Updates from inside the app.",
+      "platforma": "android"
+    },
     "winapp-windows": {
       "versiune": "0.12.3",
       "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.12.3/Instaleaza-Win-App-0.12.3.exe",
