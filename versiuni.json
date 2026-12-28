@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "3.1",
-      "cod": 31,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-3.1/BusLive-3.1.apk",
-      "sha256": "af9b3d38460c6b1cdaed3846e638b8ec62bf183c85047852298e1aee6b243c92",
-      "marime": 45415629,
-      "noutati": "Mai puține sunete înainte să vină autobuzul. Acum auzi doar două: clopoțelul, când autobuzul mai are cam 100 de metri până la stație, și anunțul de sosire, când a intrat în stație. Sunetul de dinainte, cu 30 de secunde, a fost scos. Anunțurile pentru coborâre și pentru schimbarea autobuzului sunt ca înainte.",
-      "noutatiEn": "Fewer sounds before the bus arrives. You now hear just two: the bell, when the bus is about 100 metres from the stop, and the arrival alert, when it has reached the stop. The earlier sound, 30 seconds before, is gone. The alerts for getting off and for changing buses are the same as before.",
+      "versiune": "3.2",
+      "cod": 32,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-3.2/BusLive-3.2.apk",
+      "sha256": "ff3f963428c95ef8b9e742337ae4f447a4bd3ca62c3018fc6c8968be36afc094",
+      "marime": 45417757,
+      "noutati": "Când vocea se aude în căști, muzica se dă mai încet doar cât vorbește, apoi revine. Înainte, după numele stației, muzica putea să rămână oprită.",
+      "noutatiEn": "When the voice plays in your headphones, the music gets quieter only while it speaks, then comes back. Before, the music could stay stopped after the stop name.",
       "platforma": "android"
     },
     "easy-books": {
