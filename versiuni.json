@@ -155,13 +155,13 @@
       ]
     },
     "winapp-android": {
-      "versiune": "0.8.1",
-      "cod": 12,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.1/Win-App-0.8.1.apk",
-      "sha256": "2e855c2cd2a8292c9c71b2ee6c7a41b905a4ace80a0dd5da98df705538bcada3",
-      "marime": 6602028,
-      "noutati": "Vibrațiile după muzică au acum un buton pornit/oprit la îndemână: în pagina Redare și în playerul de pe ecranul blocat. Tăria lor urmează volumul: fine când e încet, pline când e tare. În Setări a rămas un singur întrerupător. Merg doar pe difuzorul telefonului, nu și la radio.",
-      "noutatiEn": "Music haptics now have a handy on/off button: on the Player page and in the lock screen player. Their strength follows the volume: gentle when it is low, full when it is high. Settings now has a single switch. They work only on the phone speaker, and not for radio.",
+      "versiune": "0.8.2",
+      "cod": 13,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.2/Win-App-0.8.2.apk",
+      "sha256": "9fe0efa7b4fe1bb070d5eb7dcfe6d676842216e3e287741d6af2b1f67951b2ad",
+      "marime": 6607568,
+      "noutati": "În pagina Redare sunt acum două fadere, unul sub altul: unul pentru durata melodiei și unul pentru volum. Faderul de volum merge și cu TalkBack și spune procentul. Când muzica se aude pe o boxă, reglează volumul boxei.",
+      "noutatiEn": "The Player page now has two faders, one below the other: one for the song position and one for the volume. The volume fader also works with TalkBack and speaks the percentage. When music plays on a speaker, it sets the speaker volume.",
       "platforma": "android"
     },
     "winapp-windows": {
