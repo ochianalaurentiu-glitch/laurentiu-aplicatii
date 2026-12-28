@@ -42,13 +42,13 @@
       "platforma": "windows"
     },
     "buslive-android": {
-      "versiune": "3.0",
-      "cod": 30,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-3.0/BusLive-3.0.apk",
-      "sha256": "d5959f42b4e33774e0c3c9b4032a8f0d0e3b0af6e81184d9e929743531094189",
-      "marime": 45420969,
-      "noutati": "BusLive vorbește. Înainte să cobori, la orice stație, auzi un sunet de gară, apoi o voce îți spune numele stației. La schimb îți spune și ce linie iei mai departe, iar când intră în stație autobuzul așteptat, spune „Vine linia 17”. Alegi una dintre patru voci sau doar sunetul; vocea merge în română și în engleză și poate fi auzită doar în căști. Claxoanele au dispărut: sunetele sunt noi, mai plăcute și stereo, cu un clopoțel când autobuzul mai are cam 50 de metri până la stație. Vibrația urmează fiecare notă și vocea, cu trei intensități. Volumul sunetelor se alege dintr-un glisor. Temă nouă de sunete: Gară. Descărcarea e mai mare decât înainte, din cauza vocilor.",
-      "noutatiEn": "BusLive now speaks. Before you get off, at any stop, you hear a station chime, then a voice says the name of the stop. Where you change buses it also tells you which line to take, and when the bus you are waiting for arrives it says “Line 17 is coming”. Choose one of four voices, or just the chime; the voice works in Romanian and English and can be heard only in headphones. The horns are gone: the sounds are new, gentler and stereo, with a small bell when the bus is about 50 metres from the stop. The vibration follows every note and the voice, with three strengths. A slider sets the volume of the sounds. New sound theme: Train station. The download is larger than before, because of the voices.",
+      "versiune": "3.1",
+      "cod": 31,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/buslive-android-3.1/BusLive-3.1.apk",
+      "sha256": "af9b3d38460c6b1cdaed3846e638b8ec62bf183c85047852298e1aee6b243c92",
+      "marime": 45415629,
+      "noutati": "Mai puține sunete înainte să vină autobuzul. Acum auzi doar două: clopoțelul, când autobuzul mai are cam 100 de metri până la stație, și anunțul de sosire, când a intrat în stație. Sunetul de dinainte, cu 30 de secunde, a fost scos. Anunțurile pentru coborâre și pentru schimbarea autobuzului sunt ca înainte.",
+      "noutatiEn": "Fewer sounds before the bus arrives. You now hear just two: the bell, when the bus is about 100 metres from the stop, and the arrival alert, when it has reached the stop. The earlier sound, 30 seconds before, is gone. The alerts for getting off and for changing buses are the same as before.",
       "platforma": "android"
     },
     "easy-books": {
