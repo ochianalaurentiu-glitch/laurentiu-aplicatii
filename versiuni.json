@@ -119,11 +119,11 @@
       ]
     },
     "ro-tts": {
-      "versiune": "0.3.0",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.3.0/Instaleaza-RO-TTS-0.3.0.zip",
-      "sha256": "9e01c644fd73600811687dfb87c5f35d6685537b1e8ab4661664d4c986017743",
-      "marime": 121872,
-      "noutati": "Textele scrise numai cu majuscule, de exemplu subtitrările, se citesc normal, nu pe litere. „Geiger” se citește corect. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
+      "versiune": "0.3.1",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.3.1/Instaleaza-RO-TTS-0.3.1.zip",
+      "sha256": "807a114e20d0656a35815464eec38a353b36d860d22d042a6a8e55350ac0166f",
+      "marime": 125028,
+      "noutati": "Vocile nu mai rămân mute pe unele Mac-uri cu procesor M1. După instalare, vocile apar sigur în sistem, iar instalatorul verifică dacă se aud înainte să spună „Gata”; prima pregătire poate dura până la două minute. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
       "macosMinim": "14.0",
       "procesoare": [
         "arm64"
