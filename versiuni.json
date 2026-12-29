@@ -119,11 +119,11 @@
       ]
     },
     "ro-tts": {
-      "versiune": "0.3.2",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.3.2/Instaleaza-RO-TTS-0.3.2.zip",
-      "sha256": "cf3954530d7b0b4cad445f946ae0c16222bc775c02918e7e6a9641c453949898",
-      "marime": 125028,
-      "noutati": "Vocile pornesc mai repede: la prima folosire pe un Mac răspund imediat, nu după câteva secunde, iar când Mac-ul e foarte ocupat întârzierile sunt mai mici. Sună la fel ca înainte. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
+      "versiune": "0.4.2",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/ro-tts-0.4.2/Instaleaza-RO-TTS-0.4.2.zip",
+      "sha256": "8946a39ef96a80c187efac5a82bdedcdb3d254fea7cf4c300c93a49d2137526d",
+      "marime": 125034,
+      "noutati": "Nou: Citește ecranul. Opțiune, Comandă, Shift și E citește cu voce textul din fereastra din față, iar cu T în loc de E îl arată. Citește și poze sau PDF-uri scanate. E oprit până îl pornești din RO TTS, iar macOS cere voie la Înregistrarea ecranului; poza rămâne doar în memorie. Sunt incluse pornirea rapidă a vocilor și reparația pentru vocile mute pe unele Mac-uri cu M1. Vocile sunt generate de un model de inteligență artificială (Supertonic), care rulează pe Mac, fără internet.",
       "macosMinim": "14.0",
       "procesoare": [
         "arm64"
