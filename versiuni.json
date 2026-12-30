@@ -155,13 +155,13 @@
       ]
     },
     "winapp-android": {
-      "versiune": "0.8.2",
-      "cod": 13,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.2/Win-App-0.8.2.apk",
-      "sha256": "9fe0efa7b4fe1bb070d5eb7dcfe6d676842216e3e287741d6af2b1f67951b2ad",
-      "marime": 6607568,
-      "noutati": "În pagina Redare sunt acum două fadere, unul sub altul: unul pentru durata melodiei și unul pentru volum. Faderul de volum merge și cu TalkBack și spune procentul. Când muzica se aude pe o boxă, reglează volumul boxei.",
-      "noutatiEn": "The Player page now has two faders, one below the other: one for the song position and one for the volume. The volume fader also works with TalkBack and speaks the percentage. When music plays on a speaker, it sets the speaker volume.",
+      "versiune": "0.8.3",
+      "cod": 14,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.3/Win-App-0.8.3.apk",
+      "sha256": "647b4e30e26bf314064112a2220cc2adcf5640d468ec183ef8aaab90fd913b7c",
+      "marime": 6614680,
+      "noutati": "Win-App poate deschide toată muzica din telefon. La prima pornire te întreabă o singură dată: apeși Da, alegi Win-App din lista telefonului, apoi Întotdeauna. De atunci, când atingi o piesă în Fișiere sau în WhatsApp, se deschide în Win-App. Poți alege și mai târziu, din Setări, „Deschide toată muzica cu Win-App”. Win-App apare în listă și la mai multe fișiere FLAC și OGG.",
+      "noutatiEn": "Win-App can open all the music on your phone. On first start it asks you once: tap Yes, choose Win-App in the phone's list, then Always. From then on, when you tap a song in Files or WhatsApp, it opens in Win-App. You can also choose this later in Settings, \"Open all music with Win-App\". Win-App also appears in the list for more FLAC and OGG files.",
       "platforma": "android"
     },
     "winapp-windows": {
