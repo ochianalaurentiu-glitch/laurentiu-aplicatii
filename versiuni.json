@@ -156,13 +156,13 @@
       "noutatiEn": "Two HomePods linked as a stereo pair are now recognized whatever their names are: in Cast, under AirPlay, a row at the top plays on both. AutoMix now has a single checkbox in Settings, Audio, and always mixes like a DJ."
     },
     "winapp-android": {
-      "versiune": "0.8.4",
-      "cod": 15,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.4/Win-App-0.8.4.apk",
-      "sha256": "a369f51a3ca4564d9480ef7307fc0606e262a272c9838bbc5205b3ca673b248d",
-      "marime": 6624736,
-      "noutati": "Două HomePod-uri legate ca pereche stereo apar acum în Proiectare ca o singură boxă, iar muzica pleacă la amândouă deodată. Până acum se auzea doar unul. Volumul, pauza și oprirea se fac la amândouă. Dacă o boxă din pereche se pierde, cealaltă cântă mai departe, iar Win-App îți spune.",
-      "noutatiEn": "Two HomePods linked as a stereo pair now appear in Cast as one speaker, and the music is sent to both at once. Until now only one of them played. Volume, pause and stop apply to both. If one speaker of the pair is lost, the other keeps playing and Win-App tells you.",
+      "versiune": "0.8.5",
+      "cod": 16,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.5/Win-App-0.8.5.apk",
+      "sha256": "faaf3028467993f9198ae56a9098d09fadc2e43eb7fdf0229571a0dc9795999b",
+      "marime": 6624796,
+      "noutati": "Când muzica e pe AirPlay, butoanele boxei și ale telecomenzii ei merg acum și la boxele care le trimit pe IPv6, cum e JBL 4305P: pauză, redare, piesa următoare, piesa dinainte și volum. Până acum Win-App nu le lua în seamă la aceste boxe.",
+      "noutatiEn": "When music plays over AirPlay, the buttons on the speaker and its remote now also work with speakers that send them over IPv6, such as the JBL 4305P: pause, play, next song, previous song and volume. Until now Win-App ignored them on these speakers.",
       "platforma": "android"
     },
     "winapp-windows": {
