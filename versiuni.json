@@ -143,11 +143,11 @@
       ]
     },
     "winapp": {
-      "versiune": "0.3.34",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.34/Win-App-0.3.34-Universal.pkg",
-      "sha256": "f066dfe881384fb60f83763a5c901c29801db899681df15c58ebc0e902510477",
-      "marime": 8903512,
-      "noutati": "Butoanele de pe aparat își spun doar numele, fără explicații (explicațiile rămân în balonul de la mouse). Volumul își spune nivelul când îl schimbi pe buton, iar Trecerea spune secundele sau AutoMix.",
+      "versiune": "0.3.37",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.37/Win-App-0.3.37-Universal.pkg",
+      "sha256": "a2838d7c06fd429a34300385f3e05dcd9778b71b082f96648ee1b993627920dc",
+      "marime": 8921154,
+      "noutati": "Două HomePod-uri legate stereo sunt recunoscute ca pereche oricum s-ar numi: în Proiectare, la AirPlay, ai sus un rând care le pornește pe amândouă. AutoMix are acum o singură bifă în Setări, la Audio, și face mereu treceri ca un DJ.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
