@@ -156,13 +156,13 @@
       "noutatiEn": "Two HomePods linked as a stereo pair are now recognized whatever their names are: in Cast, under AirPlay, a row at the top plays on both. AutoMix now has a single checkbox in Settings, Audio, and always mixes like a DJ."
     },
     "winapp-android": {
-      "versiune": "0.8.6",
-      "cod": 17,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.6/Win-App-0.8.6.apk",
-      "sha256": "8f89dc8709955e811e51aa08aada9413fc0bf11f98001b0d5bc3000cf5cd09b4",
-      "marime": 6642340,
-      "noutati": "Când muzica e pe Cast, butoanele „înainte” și „înapoi” de pe telecomanda boxei trec acum la piesa următoare sau la cea dinainte, iar la radio trec la alt post. Win-App arată mereu ce cântă pe boxă. Dacă muzica a fost oprită din altă parte, de exemplu cu Google Asistent, butonul de redare din Win-App o pornește din nou.",
-      "noutatiEn": "When music plays over Cast, the next and previous buttons on the speaker's remote now move to the next or previous song, and to another station when playing radio. Win-App always shows what is playing on the speaker. If the music was stopped from somewhere else, for example with Google Assistant, the play button in Win-App starts it again.",
+      "versiune": "0.8.7",
+      "cod": 18,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.7/Win-App-0.8.7.apk",
+      "sha256": "12c5cea97a27ed45eb08db9ec081b31ae04bbaee295c72b90fe4c8458fd0a97d",
+      "marime": 6647656,
+      "noutati": "Când închizi boxa în timp ce cântă, muzica continuă singură pe telefon, din același loc, fie că era pe AirPlay, Cast sau Hi-Fi. Pauza pusă de pe telecomandă rămâne pauză. Pe Hi-Fi și Cast, boxa trebuie să poată spune că a fost închisă, cum face JBL 4305P.",
+      "noutatiEn": "When you turn off the speaker while it is playing, the music continues on the phone by itself, from the same place, whether it was on AirPlay, Cast or Hi-Fi. Pausing from the remote stays a pause. On Hi-Fi and Cast, the speaker must be able to report that it was turned off, as the JBL 4305P does.",
       "platforma": "android"
     },
     "winapp-windows": {
