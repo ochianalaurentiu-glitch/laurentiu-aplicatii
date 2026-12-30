@@ -155,13 +155,13 @@
       ]
     },
     "winapp-android": {
-      "versiune": "0.8.3",
-      "cod": 14,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.3/Win-App-0.8.3.apk",
-      "sha256": "647b4e30e26bf314064112a2220cc2adcf5640d468ec183ef8aaab90fd913b7c",
-      "marime": 6614680,
-      "noutati": "Win-App poate deschide toată muzica din telefon. La prima pornire te întreabă o singură dată: apeși Da, alegi Win-App din lista telefonului, apoi Întotdeauna. De atunci, când atingi o piesă în Fișiere sau în WhatsApp, se deschide în Win-App. Poți alege și mai târziu, din Setări, „Deschide toată muzica cu Win-App”. Win-App apare în listă și la mai multe fișiere FLAC și OGG.",
-      "noutatiEn": "Win-App can open all the music on your phone. On first start it asks you once: tap Yes, choose Win-App in the phone's list, then Always. From then on, when you tap a song in Files or WhatsApp, it opens in Win-App. You can also choose this later in Settings, \"Open all music with Win-App\". Win-App also appears in the list for more FLAC and OGG files.",
+      "versiune": "0.8.4",
+      "cod": 15,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.4/Win-App-0.8.4.apk",
+      "sha256": "a369f51a3ca4564d9480ef7307fc0606e262a272c9838bbc5205b3ca673b248d",
+      "marime": 6624736,
+      "noutati": "Două HomePod-uri legate ca pereche stereo apar acum în Proiectare ca o singură boxă, iar muzica pleacă la amândouă deodată. Până acum se auzea doar unul. Volumul, pauza și oprirea se fac la amândouă. Dacă o boxă din pereche se pierde, cealaltă cântă mai departe, iar Win-App îți spune.",
+      "noutatiEn": "Two HomePods linked as a stereo pair now appear in Cast as one speaker, and the music is sent to both at once. Until now only one of them played. Volume, pause and stop apply to both. If one speaker of the pair is lost, the other keeps playing and Win-App tells you.",
       "platforma": "android"
     },
     "winapp-windows": {
