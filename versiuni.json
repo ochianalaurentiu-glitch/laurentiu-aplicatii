@@ -152,7 +152,8 @@
       "procesoare": [
         "arm64",
         "x86_64"
-      ]
+      ],
+      "noutatiEn": "Two HomePods linked as a stereo pair are now recognized whatever their names are: in Cast, under AirPlay, a row at the top plays on both. AutoMix now has a single checkbox in Settings, Audio, and always mixes like a DJ."
     },
     "winapp-android": {
       "versiune": "0.8.4",
@@ -165,11 +166,12 @@
       "platforma": "android"
     },
     "winapp-windows": {
-      "versiune": "0.12.3",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.12.3/Instaleaza-Win-App-0.12.3.exe",
-      "sha256": "1e897bccaa84b9acdbb8cdd9b97a82484a17bb3de89e07034e7eccb726252fdc",
-      "marime": 91073985,
-      "noutati": "Butoanele își spun doar numele: cititorul de ecran nu mai citește și explicația din balonul de la maus.",
+      "versiune": "0.12.6",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-windows-0.12.6/Instaleaza-Win-App-0.12.6.exe",
+      "sha256": "3d36110605ba733315d13c192f020b4f0827588035df73e293488bda0c9e73e4",
+      "marime": 91089368,
+      "noutati": "Două HomePod-uri legate stereo sunt recunoscute ca pereche oricum s-ar numi: în Proiectare, la AirPlay, ai sus un rând care le pornește pe amândouă. AutoMix are acum o singură bifă în Setări, la Audio, și face mereu treceri ca un DJ. Rândul de pereche apare și dacă boxele sunt găsite cât meniul e deschis.",
+      "noutatiEn": "Two HomePods linked as a stereo pair are now recognized whatever their names are: in Cast, under AirPlay, a row at the top plays on both. AutoMix now has a single checkbox in Settings, Audio, and always mixes like a DJ. The pair row also appears when the speakers are found while the menu is open.",
       "platforma": "windows"
     }
   }
