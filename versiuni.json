@@ -156,13 +156,13 @@
       "noutatiEn": "Three new sound controls in the equalizer, on the second row. Clarity makes the sound clearer. Sound space widens the scene between the speakers without changing the voice or the bass. Same volume for all tracks brings tracks to the same level without changing the files. All are off until you turn them on. On speakers that receive the file directly (Chromecast and Hi-Fi), the sound stays unchanged."
     },
     "winapp-android": {
-      "versiune": "0.8.7",
-      "cod": 18,
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.7/Win-App-0.8.7.apk",
-      "sha256": "12c5cea97a27ed45eb08db9ec081b31ae04bbaee295c72b90fe4c8458fd0a97d",
-      "marime": 6647656,
-      "noutati": "Când închizi boxa în timp ce cântă, muzica continuă singură pe telefon, din același loc, fie că era pe AirPlay, Cast sau Hi-Fi. Pauza pusă de pe telecomandă rămâne pauză. Pe Hi-Fi și Cast, boxa trebuie să poată spune că a fost închisă, cum face JBL 4305P.",
-      "noutatiEn": "When you turn off the speaker while it is playing, the music continues on the phone by itself, from the same place, whether it was on AirPlay, Cast or Hi-Fi. Pausing from the remote stays a pause. On Hi-Fi and Cast, the speaker must be able to report that it was turned off, as the JBL 4305P does.",
+      "versiune": "0.8.8",
+      "cod": 19,
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-android-0.8.8/Win-App-0.8.8.apk",
+      "sha256": "f6e21ce8f3e41a812621445da048d3757f840ba77c2b48d146cd71b977667893",
+      "marime": 6682328,
+      "noutati": "Trei reglaje noi de sunet, în Setări, la Egalizator. Claritate limpezește sunetul. Spațiu sonor îl lărgește, fără să schimbe vocea și basul. Același volum la toate piesele aduce piesele la același nivel, fără să schimbe fișierele. Toate sunt oprite până le pornești. Se aud pe telefon, în căști și pe AirPlay, la piesele din telefon; la radio, pe Chromecast și pe Hi-Fi sunetul rămâne neschimbat.",
+      "noutatiEn": "Three new sound controls, in Settings, under Equalizer. Clarity makes the sound clearer. Sound space makes it wider without changing the voice or the bass. Same volume for all songs brings songs to the same level without changing the files. All are off until you turn them on. They work on the phone, in headphones and on AirPlay, for songs on the phone; radio, Chromecast and Hi-Fi sound stays unchanged.",
       "platforma": "android"
     },
     "winapp-windows": {
