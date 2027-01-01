@@ -152,7 +152,8 @@
       "procesoare": [
         "arm64",
         "x86_64"
-      ]
+      ],
+      "noutatiEn": "Three new sound controls in the equalizer, on the second row. Clarity makes the sound clearer. Sound space widens the scene between the speakers without changing the voice or the bass. Same volume for all tracks brings tracks to the same level without changing the files. All are off until you turn them on. On speakers that receive the file directly (Chromecast and Hi-Fi), the sound stays unchanged."
     },
     "winapp-android": {
       "versiune": "0.8.7",
