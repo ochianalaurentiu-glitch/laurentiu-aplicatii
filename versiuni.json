@@ -143,17 +143,16 @@
       ]
     },
     "winapp": {
-      "versiune": "0.3.37",
-      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.37/Win-App-0.3.37-Universal.pkg",
-      "sha256": "a2838d7c06fd429a34300385f3e05dcd9778b71b082f96648ee1b993627920dc",
-      "marime": 8921154,
-      "noutati": "Două HomePod-uri legate stereo sunt recunoscute ca pereche oricum s-ar numi: în Proiectare, la AirPlay, ai sus un rând care le pornește pe amândouă. AutoMix are acum o singură bifă în Setări, la Audio, și face mereu treceri ca un DJ.",
+      "versiune": "0.3.38",
+      "url": "https://github.com/ochianalaurentiu-glitch/laurentiu-aplicatii/releases/download/winapp-0.3.38/Win-App-0.3.38-Universal.pkg",
+      "sha256": "338d268e266e96659d634d7313fed9af12a382f76fe064d10b348fed23de0c4d",
+      "marime": 9017982,
+      "noutati": "Trei reglaje noi de sunet în egalizator, pe al doilea rând. Claritate limpezește sunetul. Spațiu sonor lărgește scena dintre boxe, fără să schimbe vocea și basul. Același volum la toate piesele aduce piesele la același nivel, fără să schimbe fișierele. Toate sunt oprite până le pornești. Pe boxele care primesc fișierul direct (Chromecast și Hi-Fi), sunetul rămâne neschimbat.",
       "macosMinim": "11.0",
       "procesoare": [
         "arm64",
         "x86_64"
-      ],
-      "noutatiEn": "Two HomePods linked as a stereo pair are now recognized whatever their names are: in Cast, under AirPlay, a row at the top plays on both. AutoMix now has a single checkbox in Settings, Audio, and always mixes like a DJ."
+      ]
     },
     "winapp-android": {
       "versiune": "0.8.7",
